@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello, I'm Christopher 👋🌐
 
 <!--
 **cmosetick/cmosetick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 🔗 Contributions to Open Source software projects:  
+https://cpm.is/open-source/tailscale-k8s-operator/
+- 🔭 I’m currently working with the Academic New Ventures Team at [@OUP](https://github.com/OUP-DTG)
+- 💾 After many years of ZFS on AMD64/Intel64, I’m currently working on ZFS on ARM64 single board computers and [Armbian](https://github.com/armbian)
+- 👥 I’m looking to collaborate on ZFS Armbian Packaging issues I've discovered
+- 🔎 I’m looking for additional corporate / enterprise sponsors
+- 📫 How to reach me: `office @ cpm.is` or Linkedin is good starting positions to reach me
+- ⚡🌋⛷ Fun fact: Volcano Enthusiast, former Year-Round-Skier
